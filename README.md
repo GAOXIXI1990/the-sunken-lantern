@@ -1,5 +1,11 @@
 # The Sunken Lantern
 
+[![make.fun](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/GAOXIXI1990/the-sunken-lantern/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/GAOXIXI1990/the-sunken-lantern/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+
+Entered in the [best maze game bounty on make.fun](https://make.fun/bounty/best-maze-game-20261212-1200).
+
 A maze game about a lantern keeper, five drowned temple depths, and the
 ember keys that sleep at the dead ends. Carry every key to the golden EXIT
 door before the wraiths — who hunt by the shortest path — catch you. Your
